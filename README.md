@@ -1,0 +1,1 @@
+# shopping-apparels-static-231226-W
