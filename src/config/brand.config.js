@@ -5,7 +5,7 @@
 export const brandConfig = {
   name: 'COLOR NOVA',
   shortName: 'COLOR NOVA',
-  siteUrl: (import.meta.env?.VITE_SITE_URL || 'https://colornova.demo').replace(/\/+$/, ''),
+  siteUrl: (import.meta.env?.VITE_SITE_URL || 'https://colornova.bizlinkmini.com').replace(/\/+$/, ''),
   defaultOgImage: '/assets/brand/colornova-og-image.jpg',
   tagline: 'WEAR THE DIFFERENCE.',
   primaryMessage: 'EXPLORE YOUR STYLE.',
