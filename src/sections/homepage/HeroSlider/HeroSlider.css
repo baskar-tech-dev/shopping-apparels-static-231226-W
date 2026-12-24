@@ -1,0 +1,109 @@
+/* =========================================================
+   COLOR NOVA — MOBILE-FIRST 5-SLIDE HERO SLIDER
+   5 distinct GPU-friendly transition systems + fluid clamp() typography
+   ========================================================= */
+
+.cn-hero-slider {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 82svh;
+  min-height: 540px;
+  max-height: 760px;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+@media (min-width: 1024px) {
+  .cn-hero-slider {
+    min-height: 620px;
+    height: min(86svh, 760px);
+  }
+}
+
+.cn-hero-headline {
+  font-size: clamp(2.25rem, 6.2vw, 4.75rem);
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+}
+
+/* Progress bar fill animation */
+@keyframes cnHeroProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.cn-progress-fill {
+  transform-origin: left center;
+  animation: cnHeroProgress var(--slide-duration, 6000ms) linear forwards;
+}
+
+.cn-progress-fill.is-paused {
+  animation-play-state: paused;
+}
+
+/* Transition 01: Cinematic Zoom + Image Reveal */
+@keyframes cnZoomReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.09);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.cn-anim-zoom {
+  animation: cnZoomReveal 850ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Transition 02: Vertical Curtain Reveal */
+@keyframes cnCurtainReveal {
+  from {
+    clip-path: inset(100% 0 0 0);
+    transform: scale(1.04);
+  }
+  to {
+    clip-path: inset(0% 0 0 0);
+    transform: scale(1);
+  }
+}
+
+.cn-anim-curtain {
+  animation: cnCurtainReveal 800ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Transition 04: Ink Splash / Color Burst Reveal */
+@keyframes cnInkBurst {
+  from {
+    clip-path: circle(8% at 75% 45%);
+    opacity: 0.4;
+  }
+  to {
+    clip-path: circle(150% at 75% 45%);
+    opacity: 1;
+  }
+}
+
+.cn-anim-ink {
+  animation: cnInkBurst 850ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cn-anim-zoom,
+  .cn-anim-curtain,
+  .cn-anim-ink {
+    animation: none !important;
+    clip-path: none !important;
+    transform: none !important;
+  }
+  .cn-progress-fill {
+    animation: none !important;
+    transform: scaleX(1) !important;
+  }
+}

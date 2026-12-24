@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="cn-mark-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00C6F7" />
+      <stop offset="50%" stop-color="#245BFF" />
+      <stop offset="100%" stop-color="#711BDB" />
+    </linearGradient>
+    <linearGradient id="cn-mark-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E600A9" />
+      <stop offset="55%" stop-color="#FF3D57" />
+      <stop offset="100%" stop-color="#FF9D00" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#101426" />
+  <path d="M51 26L27 102H44L68 26H51Z" fill="url(#cn-mark-a)" />
+  <path d="M79 26L55 102H72L96 26H79Z" fill="url(#cn-mark-b)" />
+  <circle cx="98" cy="92" r="7" fill="#FFD500" />
+</svg>

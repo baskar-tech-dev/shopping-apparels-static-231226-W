@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" fill="none">
+  <defs>
+    <linearGradient id="cn-light-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00C6F7" />
+      <stop offset="50%" stop-color="#245BFF" />
+      <stop offset="100%" stop-color="#711BDB" />
+    </linearGradient>
+    <linearGradient id="cn-light-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E600A9" />
+      <stop offset="55%" stop-color="#FF3D57" />
+      <stop offset="100%" stop-color="#FF9D00" />
+    </linearGradient>
+  </defs>
+  <path d="M21 10L9 46H17.5L29.5 10H21Z" fill="url(#cn-light-a)" />
+  <path d="M35 10L23 46H31.5L43.5 10H35Z" fill="url(#cn-light-b)" />
+  <circle cx="45" cy="41" r="3" fill="#FFD500" />
+  <text x="58" y="39" fill="#FFFFFF" font-family="Anton, Impact, sans-serif" font-size="34" font-weight="700" letter-spacing="3.5">COLOR NOVA</text>
+</svg>
