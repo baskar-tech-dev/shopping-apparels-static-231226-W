@@ -7,6 +7,7 @@ import { CartDrawer } from '../components/commerce/CartDrawer';
 import { WishlistDrawer } from '../components/commerce/WishlistDrawer';
 import { QuickViewModal } from '../components/products/QuickViewModal';
 import { Toast } from '../components/common/Toast';
+import { SplashScreen } from '../components/common/SplashScreen';
 import { Footer } from '../components/layout/Footer';
 
 import { HomePage } from '../pages/HomePage';
@@ -21,6 +22,7 @@ export function App() {
   return (
     <BrowserRouter>
       <StoreProvider>
+        <SplashScreen />
         <div className="min-h-screen flex flex-col bg-[#FFFFFF] text-[#101426]">
           <Header />
           <main className="flex-1">

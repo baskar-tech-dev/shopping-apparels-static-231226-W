@@ -13,15 +13,15 @@ export const CATEGORY_CARDS = [
   {
     label: 'T-Shirts',
     subtitle: '210–260 GSM Cotton',
-    image: '/assets/products/t-shirts/product-front.webp',
-    alt: 'White regular fit crew neck cotton T-shirt',
+    image: '/assets/products/t-shirt/01_classic_crew_neck_white/01_front_view.jpg',
+    alt: 'White classic crew neck cotton T-shirt',
     path: '/shop?category=T-Shirts',
   },
   {
     label: 'Polo T-Shirts',
     subtitle: 'Piqué & Active Knit',
-    image: '/assets/products/pique-cotton-classic-polo/front.jpg',
-    alt: 'Navy blue classic piqué cotton polo T-shirt',
+    image: '/assets/products/t-shirt/03_premium_polo_navy/01_front_view.jpg',
+    alt: 'Navy blue premium piqué cotton polo T-shirt',
     path: '/shop?category=Polo+T-Shirts',
   },
   {
@@ -118,7 +118,7 @@ export const SHOP_THE_LOOK = {
     'Coordinated silhouettes designed to pair effortlessly—shop individual pieces or add the complete look straight to your bag.',
   heroImage: '/assets/campaigns/posters/poster-wear-the-difference.jpg',
   heroAlt: 'Coordinated Color Nova streetwear outfit',
-  productIds: ['ka-002', 'ka-015', 'ka-010'],
+  productIds: ['ka-020', 'ka-015', 'ka-010'],
 };
 
 export const BRAND_STORY = {

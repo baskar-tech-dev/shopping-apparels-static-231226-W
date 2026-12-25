@@ -95,7 +95,7 @@ export const STYLE_JOURNAL_LOOKS = [
     season: 'All-Season Rotation',
     description: '240 GSM Combed Basic Tee paired with Tapered Interlock Track Pants for effortless studio-to-street proportions.',
     image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80',
-    productIds: ['ka-001', 'ka-015'],
+    productIds: ['ka-019', 'ka-015'],
     shopPath: '/shop?collection=Essentials',
   },
   {

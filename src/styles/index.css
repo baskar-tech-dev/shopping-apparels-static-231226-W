@@ -124,6 +124,49 @@
   scrollbar-width: none;
 }
 
+/* Color Nova Splash Screen — subtle silk drift & progress glow */
+@keyframes cn-ribbon-drift-a {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(8px, 6px, 0);
+  }
+}
+
+@keyframes cn-ribbon-drift-b {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-8px, -6px, 0);
+  }
+}
+
+.cn-ribbon-float-tl {
+  animation: cn-ribbon-drift-a 6.5s ease-in-out infinite;
+  transform-origin: top left;
+}
+
+.cn-ribbon-float-tr {
+  animation: cn-ribbon-drift-b 7.2s ease-in-out infinite;
+  transform-origin: top right;
+}
+
+.cn-ribbon-float-bl {
+  animation: cn-ribbon-drift-b 6.8s ease-in-out infinite;
+  transform-origin: bottom left;
+}
+
+.cn-ribbon-float-br {
+  animation: cn-ribbon-drift-a 7.5s ease-in-out infinite;
+  transform-origin: bottom right;
+}
+
+.cn-splash-bar-glow {
+  box-shadow: 0 0 12px rgba(242, 42, 145, 0.42), 0 0 4px rgba(107, 53, 219, 0.35);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
